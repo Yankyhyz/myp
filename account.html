@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的账户 - 红色筑梦·少儿编程公益网</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="images/网站logo/Logo.png" alt="红色筑梦·少儿编程公益网">
+                <span class="logo-text">红色筑梦·少儿编程公益网</span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="courses.html">课程推荐</a></li>
+                    <li><a href="works.html">作品展示</a></li>
+                    <li><a href="resources.html">学习资源</a></li>
+                    <li><a href="account.html" class="active">我的账户</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="account-page">
+        <!-- 未登录状态显示 -->
+        <div class="auth-container" id="authForms">
+            <div class="auth-box">
+                <div class="auth-header">
+                    <button class="auth-tab active" data-tab="login">登录</button>
+                    <button class="auth-tab" data-tab="register">注册</button>
+                </div>
+                
+                <!-- 登录表单 -->
+                <form id="loginForm" class="auth-form active">
+                    <div class="form-group">
+                        <div class="input-with-icon">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="loginUsername" placeholder="用名" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="input-with-icon">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="loginPassword" placeholder="密码" required>
+                        </div>
+                    </div>
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input type="checkbox" id="rememberMe">
+                            <span>记住我</span>
+                        </label>
+                        <a href="#" class="forgot-password">忘记密码？</a>
+                    </div>
+                    <button type="submit" class="btn-submit">登录</button>
+                    <div class="social-login">
+                        <p>其他登录方式</p>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon"><i class="fab fa-weixin"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-qq"></i></a>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- 注册表单 -->
+                <form id="registerForm" class="auth-form">
+                    <div class="form-group">
+                        <div class="input-with-icon">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="registerUsername" placeholder="用户名" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="input-with-icon">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="registerEmail" placeholder="电子邮箱" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="input-with-icon">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="registerPassword" placeholder="密码" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="input-with-icon">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="confirmPassword" placeholder="确认密码" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-submit">注册</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- 登录后显示 -->
+        <div class="dashboard-container" id="userDashboard" style="display: none;">
+            <div class="dashboard-header">
+                <div class="user-welcome">
+                    <div class="user-avatar">
+                        <img src="images/default-avatar.jpg" alt="用户头像">
+                        <button class="change-avatar"><i class="fas fa-camera"></i></button>
+                    </div>
+                    <div class="user-info">
+                        <h2>欢迎回来，<span class="username">小明</span></h2>
+                        <p class="user-role">学员</p>
+                    </div>
+                </div>
+                <div class="quick-stats">
+                    <div class="stat-card">
+                        <i class="fas fa-book-reader"></i>
+                        <div class="stat-info">
+                            <span class="stat-value">3</span>
+                            <span class="stat-label">在学课程</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-clock"></i>
+                        <div class="stat-info">
+                            <span class="stat-value">24h</span>
+                            <span class="stat-label">学习时长</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-trophy"></i>
+                        <div class="stat-info">
+                            <span class="stat-value">5</span>
+                            <span class="stat-label">获得成就</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-content">
+                <div class="dashboard-grid">
+                    <!-- 学习进度 -->
+                    <div class="dashboard-card learning-progress">
+                        <h3><i class="fas fa-graduation-cap"></i> 学习进度</h3>
+                        <div class="course-list">
+                            <div class="course-progress-item">
+                                <div class="course-info">
+                                    <h4>Scratch基础课程</h4>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 75%"></div>
+                                    </div>
+                                    <span class="progress-text">75% 完成</span>
+                                </div>
+                                <a href="#" class="btn-continue">继续学习</a>
+                            </div>
+                            <div class="course-progress-item">
+                                <div class="course-info">
+                                    <h4>Python入门课程</h4>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 45%"></div>
+                                    </div>
+                                    <span class="progress-text">45% 完成</span>
+                                </div>
+                                <a href="#" class="btn-continue">继续学习</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 最近活动 -->
+                    <div class="dashboard-card recent-activities">
+                        <h3><i class="fas fa-history"></i> 最近活动</h3>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <div class="activity-icon"><i class="fas fa-code"></i></div>
+                                <div class="activity-content">
+                                    <p>完成了 Python 第三章练习</p>
+                                    <span class="activity-time">2小时前</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon"><i class="fas fa-trophy"></i></div>
+                                <div class="activity-content">
+                                    <p>获得"编程能手"徽章</p>
+                                    <span class="activity-time">昨天</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 账户设置 -->
+                    <div class="dashboard-card account-settings">
+                        <h3><i class="fas fa-cog"></i> 账户设置</h3>
+                        <form id="settingsForm">
+                            <div class="settings-group">
+                                <label>修改密码</label>
+                                <input type="password" placeholder="当前密码">
+                                <input type="password" placeholder="新密码">
+                                <input type="password" placeholder="确认新密码">
+                            </div>
+                            <div class="settings-group">
+                                <label>通知设置</label>
+                                <div class="notification-options">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" checked>
+                                        <span>课程更新提醒</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" checked>
+                                        <span>学习提醒</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn-save">保存设置</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>联系我们</h3>
+                    <p><i class="fas fa-phone"></i> 400-123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@example.com</p>
+                </div>
+                <div class="footer-links">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="courses.html">课程介绍</a></li>
+                        <li><a href="works.html">学员作品</a></li>
+                        <li><a href="resources.html">学习资源</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 红色筑梦·少儿编程公益网. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html> 

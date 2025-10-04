@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学习资源 - 红色筑梦·少儿编程公益网</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="images/网站logo/Logo.png" alt="红色筑梦·少儿编程公益网">
+                <span class="logo-text">红色筑梦·少儿编程公益网</span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="courses.html">课程推荐</a></li>
+                    <li><a href="works.html">作品展示</a></li>
+                    <li><a href="resources.html" class="active">学习资源</a></li>
+                    <li><a href="account.html">我的账户</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="resources-page">
+        <section class="resources-header">
+            <div class="container">
+                <h1>学习资源</h1>
+                <div class="resource-categories">
+                    <button class="category-btn active" data-category="all">全部资源</button>
+                    <button class="category-btn" data-category="tutorial">编程教程</button>
+                    <button class="category-btn" data-category="ebook">电子书籍</button>
+                    <button class="category-btn" data-category="video">视频教程</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="resources-content">
+            <div class="container">
+                <div class="resources-grid">
+                    <div class="resource-card" data-type="tutorial">
+                        <div class="resource-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="resource-info">
+                            <h3>Scratch基础教程</h3>
+                            <p class="resource-desc">适合初学者的Scratch图形化编程入门教程</p>
+                            <div class="resource-meta">
+                                <span><i class="fas fa-eye"></i> 1200次浏览</span>
+                                <span><i class="fas fa-star"></i> 4.8分</span>
+                            </div>
+                            <div class="resource-actions">
+                                <a href="#" class="download-btn">立即下载</a>
+                                <button class="rate-btn">评分</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="resource-card" data-type="ebook">
+                        <div class="resource-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <div class="resource-info">
+                            <h3>Python编程思维</h3>
+                            <p class="resource-desc">Python编程基础知识与实践案例</p>
+                            <div class="resource-meta">
+                                <span><i class="fas fa-eye"></i> 850次浏览</span>
+                                <span><i class="fas fa-star"></i> 4.6分</span>
+                            </div>
+                            <div class="resource-actions">
+                                <a href="#" class="download-btn">立即下载</a>
+                                <button class="rate-btn">评分</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="resource-card" data-type="video">
+                        <div class="resource-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <div class="resource-info">
+                            <h3>C++视频教程</h3>
+                            <p class="resource-desc">零基础入门C++编程语言视频教程</p>
+                            <div class="resource-meta">
+                                <span><i class="fas fa-eye"></i> 2000次浏览</span>
+                                <span><i class="fas fa-star"></i> 4.9分</span>
+                            </div>
+                            <div class="resource-actions">
+                                <a href="#" class="watch-btn">在线观看</a>
+                                <button class="rate-btn">评分</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="comments-section">
+                    <h2>资源评论</h2>
+                    <div class="comment-form">
+                        <textarea placeholder="写下你的评论..."></textarea>
+                        <button type="submit">发表评论</button>
+                    </div>
+                    <div class="comments-list">
+                        <!-- 评论列表将通过JavaScript动态加载 -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 红色筑梦·少儿编程公益网. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
+    <script src="https://kit.fontawesome.com/your-code.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html> 

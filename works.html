@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品展示 - 红色筑梦·少儿编程公益网</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="images/网站logo/Logo.png" alt="红色筑梦·少儿编程公益网">
+                <span class="logo-text">红色筑梦·少儿编程公益网</span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="courses.html">课程推荐</a></li>
+                    <li><a href="works.html" class="active">作品展示</a></li>
+                    <li><a href="resources.html">学习资源</a></li>
+                    <li><a href="account.html">我的账户</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="works-page">
+        <section class="works-header">
+            <div class="container">
+                <h1>作品展示</h1>
+                <div class="works-filter">
+                    <button class="filter-btn active" data-filter="all">全部</button>
+                    <button class="filter-btn" data-filter="scratch">Scratch作品</button>
+                    <button class="filter-btn" data-filter="python">Python作品</button>
+                    <button class="filter-btn" data-filter="cpp">C++作品</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="works-gallery">
+            <div class="container">
+                <div class="works-grid">
+                    <div class="work-item" data-category="scratch">
+                        <div class="work-image">
+                            <img src="images/作品展示/红色记忆游戏.jpg" alt="红色记忆游戏">
+                            <div class="work-overlay">
+                                <div class="work-info">
+                                    <h3>红色记忆游戏</h3>
+                                    <p>作者：小红 | 年级：四年级</p>
+                                    <a href="#" class="view-work">查看作品</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="work-item" data-category="python">
+                        <div class="work-image">
+                            <img src="images\作品展示\党史知识问答.jpg" alt="党史知识问答">
+                            <div class="work-overlay">
+                                <div class="work-info">
+                                    <h3>党史知识问答</h3>
+                                    <p>作者：小明 | 年级：六年级</p>
+                                    <a href="#" class="view-work">查看作品</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="work-item" data-category="cpp">
+                        <div class="work-image">
+                            <img src="images\作品展示\寻找红色足迹.jpg" alt="红色足迹寻访">
+                            <div class="work-overlay">
+                                <div class="work-info">
+                                    <h3>红色足迹寻访</h3>
+                                    <p>作者：小华 | 年级：初二</p>
+                                    <a href="#" class="view-work">查看作品</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 更多作品项目 -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 红色筑梦·少儿编程公益网. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html> 
